@@ -1021,6 +1021,57 @@ button:hover,
   }
 }
 
+
+/* =========================================================
+   ALIGN ALL PROJECT CARDS
+   ========================================================= */
+.projects-grid {
+  align-items: stretch;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.project-visual {
+  flex: 0 0 245px;
+}
+
+.project-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.project-body h3 {
+  min-height: 3.5rem;
+  line-height: 1.35;
+}
+
+.project-body p {
+  min-height: 5.1rem;
+  margin-bottom: 0;
+}
+
+.project-body .tags {
+  margin-top: auto;
+  padding-top: 18px;
+}
+
+@media (max-width: 620px) {
+  .project-body h3,
+  .project-body p {
+    min-height: auto;
+  }
+
+  .project-body .tags {
+    margin-top: 18px;
+    padding-top: 0;
+  }
+}
+
 </style>
 </head>
 <body>
